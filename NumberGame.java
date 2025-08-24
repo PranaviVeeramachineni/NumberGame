@@ -14,7 +14,7 @@ public class NumberGame {
 
         // Loop for attempts
         for (int attempt = 1; attempt <= attemptsAllowed; attempt++) {
-            System.out.print("Attempt " + attempt + ": Enter your guess → ");
+            System.out.print("Attempt " + attempt + ": Enter your guess: ");
             int guess = input.nextInt();
 
             if (guess == target) {
@@ -68,3 +68,4 @@ public class NumberGame {
         scanner.close();
     }
 }
+
